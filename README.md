@@ -57,7 +57,7 @@ I love turning ideas into beautiful, responsive, and functional designs — from
 
 ### 📫 Connect With Me
 
-- 💼 [LinkedIn]([https://www.linkedin.com/in/your-linkedin/](https://www.linkedin.com/in/dixit-satote-197791146/))  
+- 💼 [LinkedIn](https://www.linkedin.com/in/dixit-satote-197791146/)  
 - 🌐 [Portfolio](https://your-portfolio-link.com)  
 - 📧 Email: dixitsatotebca15@gmail.com
 
